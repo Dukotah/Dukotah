@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="DUKOTAH rendered as rotating 3D ASCII art in a terminal window" />
+  <img src="./banner.svg" width="100%" alt="DUKE rendered as rotating 3D ASCII art in a terminal window" />
 </p>
 
 <p align="center">
-  <a href="https://dukotah.com"><img src="https://img.shields.io/badge/dukotah.com-0b0d12?style=for-the-badge&logo=googlechrome&logoColor=e8894a" alt="dukotah.com" /></a>
-  <a href="https://copperbaytech.com"><img src="https://img.shields.io/badge/Copper_Bay_Tech-0b0d12?style=for-the-badge&logo=vercel&logoColor=e8894a" alt="Copper Bay Tech" /></a>
-  <a href="mailto:Dukotah@gmail.com"><img src="https://img.shields.io/badge/Email-0b0d12?style=for-the-badge&logo=gmail&logoColor=e8894a" alt="Email" /></a>
+  <a href="https://dukotah.com"><img src="https://img.shields.io/badge/dukotah.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="dukotah.com" /></a>
+  <a href="https://copperbaytech.com"><img src="https://img.shields.io/badge/Copper_Bay_Tech-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Copper Bay Tech" /></a>
+  <a href="mailto:Dukotah@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---

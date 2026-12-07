@@ -1,11 +1,11 @@
-"""Render an animated SVG banner: the name DUKOTAH as extruded 3D letters,
+"""Render an animated SVG banner: the name DUKE as extruded 3D letters,
 shaded with ASCII luminance characters (donut.c style), swaying in 3D.
 Camera sits at z = -DIST looking toward +z; y is up."""
 import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-NAME = "DUKOTAH"
+NAME = "DUKE"
 COLS, ROWS = 120, 34
 FRAMES = 60
 SHADES = ".,-~:;=!*#$@"
@@ -43,7 +43,7 @@ P[:, 0] -= W / 2; P[:, 1] = H / 2 - P[:, 1]; N[:, 1] *= -1     # center, y up
 
 LIGHT = np.array([-0.42, 0.48, -0.77]); LIGHT /= np.linalg.norm(LIGHT)
 DIST = 700.0
-FOCAL = 0.84 * COLS / W * DIST          # fit width at rest
+FOCAL = min(0.80 * COLS / W, 19 / (H * ASPECT)) * DIST          # fit width at rest
 
 
 def render(t):
