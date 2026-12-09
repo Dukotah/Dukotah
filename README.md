@@ -10,7 +10,7 @@
 
 ---
 
-I'm **Dukotah Hutcheon**, a builder in Sonoma County, California. I run [**Copper Bay Tech**](https://copperbaytech.com), and I spend my time on **security tooling**, **AI evaluation**, **games**, and the occasional **unsolved puzzle**. I also contribute fixes upstream to government open source: **NSA, USGS, NASA, and the national labs**.
+I'm **Dukotah Hutcheon**, a builder in Sonoma County, California. I run [**Copper Bay Tech**](https://copperbaytech.com), and I spend my time on **security tooling**, **AI evaluation**, **games**, and the occasional **unsolved puzzle**. I also contribute fixes upstream to security tooling and government open source: **three.js, angr, CrowdSec, NSA, NASA, USGS, and the national labs**.
 
 ## Featured work
 
@@ -26,13 +26,26 @@ I'm **Dukotah Hutcheon**, a builder in Sonoma County, California. I run [**Coppe
 
 ## Upstream contributions
 
-| Organization | Repository | Contribution |
-|:--|:--|:--|
-| NSA | [ghidra](https://github.com/NationalSecurityAgency/ghidra) | Xtensa and ARM processor-spec fixes |
-| NSA | [rank-based-linkage](https://github.com/NationalSecurityAgency/rank-based-linkage) | Graph post-processor and preprocessor |
-| USGS | [dataretrieval-python](https://github.com/DOI-USGS/dataretrieval-python) | Query-parameter fix |
+Merged fixes in other people's projects:
 
-Plus open pull requests to **NASA, LLNL, LANL, CISA, and NRL** projects.
+| Project | Repository | Contribution |
+|:--|:--|:--|
+| three.js | [three.js](https://github.com/mrdoob/three.js/pull/35642) | Instanced interleaved attributes stay instanced when deinterleaved |
+| NSA | [ghidra](https://github.com/NationalSecurityAgency/ghidra) | Xtensa and ARM processor-spec fixes |
+| NSA | [rank-based-linkage](https://github.com/NationalSecurityAgency/rank-based-linkage/pull/3) | Linkage-graph viewer and network-traffic preprocessor |
+| NSA | [skills-service](https://github.com/NationalSecurityAgency/skills-service/pull/4129) | Line-ending fix for pasted text in the editor |
+| NASA | [3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS/pull/1794) | Point-cloud oct-encoded normals decoded correctly |
+| USGS | [dataretrieval-python](https://github.com/DOI-USGS/dataretrieval-python/pull/473) | Numeric and boolean query values no longer dropped |
+| LLNL | [Caliper](https://github.com/llnl/Caliper/pull/778) | Trace-event sync falls back to the global start time |
+| CISA | [pshtt](https://github.com/cisagov/pshtt/pull/277) | HTTPS enforcement rule documented |
+| CrowdSec | [crowdsec](https://github.com/crowdsecurity/crowdsec/pull/4855) | Nil context expression no longer panics the alert pipeline |
+| angr | [angr](https://github.com/angr/angr/pull/7819) | strncat model always NUL-terminates on truncation |
+| ProjectDiscovery | [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates/pull/18006) | Two invalid templates made loadable |
+| pefile | [pefile](https://github.com/erocarrera/pefile/pull/682) | Renamed exports and imports padded correctly |
+| Binary Refinery | [refinery](https://github.com/binref/refinery/pull/119) | Quote stripping limited to real quote characters |
+| signature-base | [signature-base](https://github.com/Neo23x0/signature-base/pull/441) | Removed a YARA rule that could never match |
+
+Plus open pull requests to **LANL, NRL, mitmproxy, impacket, and Volatility**, and the [full list](https://github.com/pulls?q=is%3Apr+author%3ADukotah+is%3Amerged+-user%3ADukotah).
 
 ## Toolbox
 
