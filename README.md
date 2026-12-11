@@ -69,10 +69,6 @@ Plus open pull requests to **LANL, NRL, mitmproxy, impacket, and Volatility**, a
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dukotah&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=4" alt="Trophies" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dukotah/Dukotah/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dukotah/Dukotah/output/github-snake.svg" />
