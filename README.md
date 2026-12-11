@@ -8,6 +8,10 @@
   <a href="mailto:Dukotah@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Builder+in+Sonoma+County%2C+California;Security+tooling+%E2%80%A2+AI+evals+%E2%80%A2+OSINT;Upstream+fixes%3A+three.js+%E2%80%A2+angr+%E2%80%A2+NSA+%E2%80%A2+NASA;Build%2C+break%2C+debug%2C+ship." alt="typing" />
+</p>
+
 ---
 
 I'm **Dukotah Hutcheon**, a builder in Sonoma County, California. I run [**Copper Bay Tech**](https://copperbaytech.com), and I spend my time on **security tooling**, **AI evaluation**, **games**, and the occasional **unsolved puzzle**. I also contribute fixes upstream to security tooling and government open source: **three.js, angr, CrowdSec, NSA, NASA, USGS, and the national labs**.
@@ -51,6 +55,29 @@ Plus open pull requests to **LANL, NRL, mitmproxy, impacket, and Volatility**, a
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,ts,cpp,java,rust,go,nextjs,react,tailwind,vercel,linux,git&theme=dark" alt="Python, TypeScript, C++, Java, Rust, Go, Next.js, React, Tailwind, Vercel, Linux, Git" />
+</p>
+
+## Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dukotah&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&bg_color=0D1117" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dukotah&layout=compact&hide_border=true&langs_count=8&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Dukotah&hide_border=true&background=0D1117&stroke=1F6FEB&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&sideNums=C9D1D9&currStreakNum=C9D1D9&dayLabels=8B949E" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Dukotah&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=4" alt="Trophies" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dukotah/Dukotah/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dukotah/Dukotah/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/Dukotah/Dukotah/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
